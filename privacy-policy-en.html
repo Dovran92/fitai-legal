@@ -3,127 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FitAI — Privacy Policy</title>
+<title>FitAI: Privacy Policy</title>
 <style>
-  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 820px;
-         margin: 0 auto; padding: 24px; line-height: 1.6; color: #1e293b; }
-  h1 { color: #2563eb; } h2 { color: #1e3a8a; margin-top: 28px; }
-  code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
-  a { color: #2563eb; }
-  .muted { color: #64748b; font-size: 14px; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; max-width: 720px; margin: 0 auto;
+         padding: 24px 20px 48px; line-height: 1.6; color: #33203a; background: #f6f9f0; }
+  h1 { font-size: 28px; line-height: 1.25; font-weight: 600; } h2 { font-size: 19px; margin-top: 32px; }
+  li { margin: 7px 0; } a { color: #33203a; text-underline-offset: 3px; }
+  code { background: #e4ecd8; padding: 1px 5px; border-radius: 4px; font-size: .9em; overflow-wrap: anywhere; }
+  .muted { color: #6b5a72; font-size: 14px; }
 </style>
 </head>
 <body>
 
-<h1>Privacy Policy — FitAI</h1>
-<p class="muted">Last updated: August 27, 2026</p>
+<h1>Privacy Policy</h1>
+<p class="muted">FitAI. Last updated: January 1, 2027</p>
 
-<p>This privacy policy explains how the <strong>FitAI</strong> mobile application (the “App”)
-collects, uses, and protects your personal data. By using the App, you agree to this policy.</p>
-
-<h2>1. Data We Collect</h2>
+<h2>In short</h2>
 <ul>
-  <li><strong>Account information:</strong> Email address and Google sign-in details
-      (via Firebase Authentication).</li>
-  <li><strong>Health &amp; fitness data:</strong> Age, height, weight, gender, activity level,
-      goals; calorie, water, and weight logs; meal analyses and your history.</li>
-  <li><strong>Camera &amp; images:</strong> Photos you take for meal/barcode scanning. Photos are
-      processed for analysis only; they are not permanently stored on your device or our server.</li>
-  <li><strong>Subscription information:</strong> Premium purchase and subscription status
-      (via RevenueCat; we do <em>not</em> see or store your payment card details — these are
-      handled by Google Play).</li>
-  <li><strong>Usage data:</strong> In-app quota/usage counters and basic error/crash information.</li>
-  <li><strong>Advertising identifiers:</strong> If you use the free version, Google AdMob may
-      collect your Android Advertising ID and other device/app signals to serve and measure ads.
-      Premium subscribers do not see ads.</li>
-  <li><strong>Analytics and crash data:</strong> We use Google Firebase Analytics and Crashlytics
-      to see how the App is used and to receive an automatic report when it crashes. These carry
-      your app user ID, your app and device version, and &mdash; for a crash &mdash; a technical
-      stack trace. They never carry your meal photos, your health notes, or the contents of your
-      coach conversations.</li>
-  <li><strong>Health &amp; fitness data (only if you connect it):</strong> If you turn on
-      <strong>Profile &rarr; Connected devices</strong>, the App reads your step count and active
-      calories from Health Connect &mdash; the Android service your watch and other health apps
-      share &mdash; and writes the meals and water you log here back into it. Steps and active
-      calories read this way <strong>stay on your device and are never sent to our
-      servers</strong>. You can withdraw any of these at any time in your phone Health Connect
-      settings.</li>
+  <li>FitAI is for people aged 18 and over.</li>
+  <li>Your food photos and what you write to the coach are sent to Google’s AI to be read. We do not keep scan photos on our server.</li>
+  <li>The health profile is optional. It is processed only with your explicit consent, which you can withdraw at any time.</li>
+  <li>We do not sell your data. Versions 2.0.0 and later have no ads.</li>
+  <li>You can permanently delete your account and data inside the app.</li>
 </ul>
 
-<h2>2. How We Use Data</h2>
+<h2>1. Who is responsible</h2>
+<p>FitAI (package <code>com.aistudio.fitai.vkyrsp</code>) is developed by Dovran Allanazarov, İstanbul, Türkiye, who is the data controller. You can reach us about anything here at <a href="mailto:dovranallanazarov25@gmail.com">dovranallanazarov25@gmail.com</a>.</p>
+
+<h2>2. What we process</h2>
 <ul>
-  <li>To calculate personalized calorie/macro targets and nutrition advice.</li>
-  <li>To analyze meal photos and barcode scans.</li>
-  <li>To provide the AI Coach, smart insights, and meal plan features.</li>
-  <li>To sync your account across devices and verify subscription status.</li>
-  <li>To prevent abuse and keep the service secure.</li>
+  <li><strong>Account:</strong> your email address and, with Google sign-in, the name and account ID Google passes on.</li>
+  <li><strong>Body details and goals:</strong> age, height, weight, target weight, gender, activity level and goal.</li>
+  <li><strong>Diary:</strong> meals, calories and nutrients, water, weight and fasting records. Meal lines stay on your phone; daily totals sync with your account.</li>
+  <li><strong>Health profile (optional, sensitive data):</strong> if you add them, conditions, allergens, kidney and liver status, pregnancy or breastfeeding, and a short note. Processed only with the explicit consent you give separately in the app.</li>
+  <li><strong>Meal, fridge and menu photos:</strong> sent to our server to read the food in them and not stored there. The photo of a meal you add to your diary stays on your phone only.</li>
+  <li><strong>Coach chat:</strong> your message and the last few messages pass through our server while an answer is written. The chat history stays on your phone and is not stored on our server.</li>
+  <li><strong>First scan without an account:</strong> to allow it once per phone we keep a one-way hash of the ID your phone gives this app.</li>
+  <li><strong>Shared goal and family membership (only if you join):</strong> the name you type is visible to the person you pair with or to your family group. A goal partner also sees on which days you met your goal. Your meals, weight and calories are not visible.</li>
+  <li><strong>Health Connect (only if you connect it):</strong> your steps and active calories are read, and the meals and water you log here are written there. The steps and calories we read stay on your phone and are not sent to our server.</li>
+  <li><strong>Ramadan layout:</strong> whether it is on and the city you chose stay on your phone only.</li>
+  <li><strong>Membership:</strong> purchase and subscription status. We never see card details; payment happens in Google Play.</li>
+  <li><strong>Notifications and usage:</strong> your device’s notification token, and daily scan and message counters.</li>
+  <li><strong>Analytics and crash reports:</strong> which screens and features are used, device and app version, your in-app user ID, and a technical trace after a crash. Your photos, health profile and coach chat are not part of it.</li>
+  <li><strong>Answers you report:</strong> if you report an AI answer, we keep the answer and the reason you chose, without recording who you are.</li>
 </ul>
 
-<h2>3. Third-Party Services</h2>
-<p>The App shares data with the following services to provide functionality:</p>
+<h2>3. Why, and on what legal basis</h2>
 <ul>
-  <li><strong>Google Firebase</strong> (authentication) —
-      <a href="https://firebase.google.com/support/privacy">Privacy</a></li>
-  <li><strong>Google Gemini API</strong> — meal photos and text prompts are sent to Google for
-      AI analysis. <a href="https://ai.google.dev/gemini-api/terms">Terms</a></li>
-  <li><strong>RevenueCat</strong> (subscription management) —
-      <a href="https://www.revenuecat.com/privacy">Privacy</a></li>
-  <li><strong>Open Food Facts</strong> (barcode product database) —
-      <a href="https://world.openfoodfacts.org/privacy">Privacy</a></li>
-  <li><strong>Google AdMob</strong> — shows ads (banner, interstitial, and optional rewarded
-      video) to free-tier users only.
-      <a href="https://support.google.com/admob/answer/6128543">Privacy</a> &middot;
-      <a href="https://policies.google.com/technologies/ads">Ad technology</a></li>
-  <li><strong>Google Firebase (Analytics &amp; Crashlytics)</strong> — usage analytics and
-      automatic crash reporting, for all users.
-      <a href="https://firebase.google.com/support/privacy">Privacy</a></li>
-  <li><strong>Health Connect</strong> — on-device only, and only if you connect it. It is where
-      your watch and other health apps exchange data with each other; it is not a company we send
-      your data to.
-      <a href="https://support.google.com/android/answer/12201227">How it works</a></li>
-  <li><strong>Our own server</strong> — your logs and profile are stored on a secure server
-      (MySQL), protected by Firebase authentication.</li>
+  <li><strong>To provide the service</strong> (targets, scans, coach, plans, sync, membership): our contract with you (GDPR Art. 6(1)(b); Turkish KVKK Art. 5/2-c).</li>
+  <li><strong>Your health profile and sending it to the AI:</strong> your explicit consent (GDPR Art. 9(2)(a); KVKK Art. 6/3-a). The app works without it.</li>
+  <li><strong>Security, preventing abuse and finding errors:</strong> our legitimate interest (GDPR Art. 6(1)(f); KVKK Art. 5/2-f).</li>
+  <li><strong>Legal duties and protecting rights</strong> (GDPR Art. 6(1)(c); KVKK Art. 5/2-ç and e).</li>
+  <li>In the European Economic Area and the United Kingdom, analytics runs only if you allow it in the consent form.</li>
 </ul>
-<p>We <strong>do not sell your data</strong> for advertising or marketing. On first launch (and
-periodically afterward, where required by law), the App shows a Google-provided consent form so
-you can choose whether ads are personalized; you can change this choice anytime from
-<strong>Profile &rarr; Privacy options</strong>. That same choice also governs analytics: where
-the GDPR applies, measurement stays limited until you answer the form. If you watch a rewarded
-video ad for a bonus scan, we send AdMob your internal app user ID (not your email or name) so it
-can verify the reward server-side.</p>
 
-<h2>4. Data Retention &amp; Deletion</h2>
-<p>Your data is retained while your account is active. You can permanently delete your account and
-all associated data at any time, directly in the App &mdash; go to
-<strong>Profile &rarr; Delete account</strong>. This immediately and permanently erases your
-profile, logs, and history from our server and cannot be undone. If you would rather not use the
-in-app option, you can also request deletion by emailing us at the address below; we process such
-requests within a reasonable time. Meal-scan photos are never permanently stored, on your device
-or on our server.</p>
+<h2>4. Who receives it, and where it is processed</h2>
+<p>We collect data electronically, from what you enter and from your device. These providers process it on our behalf:</p>
+<ul>
+  <li><strong>Google Cloud and Firebase:</strong> server, database, sign-in, notifications, analytics and crash reports. Our server is in the European Union; Google may also use systems in other countries. <a href="https://policies.google.com/privacy">Google privacy</a></li>
+  <li><strong>Google Gemini API:</strong> receives the photo, your message, body details, goals and, with your consent, your health profile to write an answer. Your name and email are not sent. <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a></li>
+  <li><strong>RevenueCat (USA):</strong> processes subscription status and your in-app user ID. <a href="https://www.revenuecat.com/privacy/">Privacy</a></li>
+  <li><strong>Google Play:</strong> takes the payment and manages the subscription.</li>
+  <li><strong>Open Food Facts (France):</strong> receives the barcode number you scan and nothing about you. <a href="https://world.openfoodfacts.org/privacy">Privacy</a></li>
+</ul>
+<p>Your data is therefore also processed outside your country. We do not sell it, do not use it for advertising, and do not share it with anyone else unless the law requires it.</p>
 
-<h2>5. Security</h2>
-<p>Data is transmitted over encrypted connections (HTTPS) and server access is protected by
-authentication. While no method is 100% secure, we take reasonable measures to protect your data.</p>
+<h2>5. Ads</h2>
+<p>Versions 2.0.0 and later have no ads and do not read your advertising ID. Versions up to 1.6.0 may show Google AdMob ads to free users, for which AdMob may process your advertising ID and device signals. Updating moves you to the version without ads.</p>
 
-<h2>6. Children’s Privacy</h2>
-<p>The App is not directed to children under 13, and we do not knowingly collect data from them.</p>
+<h2>6. How long we keep it</h2>
+<ul>
+  <li>Account, profile, daily totals and counters: as long as your account exists. Deleted at once when you delete the account.</li>
+  <li>Scan photos and coach messages: not stored on our server. Google may keep them for the limited time in its own terms to prevent abuse.</li>
+  <li>The hash for the scan without an account: as long as needed to stop the free scan from being used again.</li>
+  <li>Reported answers: until reviewed, without your identity.</li>
+  <li>Analytics and crash reports: for the retention periods of Google Firebase.</li>
+  <li>Purchase records: at Google Play and RevenueCat, for the periods the law requires.</li>
+</ul>
 
-<h2>7. Camera Permission</h2>
-<p>The camera permission is used only for meal and barcode scanning. You can revoke it anytime in
-your device settings; only the scanning feature will be disabled.</p>
+<h2>7. Deleting your account and data</h2>
+<p>In the app, <strong>Profile → Delete my account</strong> permanently deletes your account and the data on our server at once. Without the app you can use the <a href="https://fitai-intelligence.web.app/delete-account">deletion form</a> or write to us. To delete only the health profile, clear its fields and save. Deleting the account does not cancel a subscription; cancel that in Google Play, under Subscriptions.</p>
 
-<h2>8. Your Rights</h2>
-<p>You have the right to access, correct, or request deletion of your data. To exercise these
-rights, contact us.</p>
+<h2>8. Your rights</h2>
+<p>You can ask whether we process your data, get a copy, have it corrected or deleted, restrict or object to its processing, have it moved to another service, object to a result produced only by automated analysis, and withdraw consent at any time. Write to <a href="mailto:dovranallanazarov25@gmail.com">dovranallanazarov25@gmail.com</a>; we answer free of charge within 30 days. You can also complain to your data protection authority, which in Türkiye is the Personal Data Protection Authority (KVKK).</p>
 
-<h2>9. Changes to This Policy</h2>
-<p>We may update this policy from time to time. For significant changes we will notify you in the
-App or on this page. The “Last updated” date reflects the most current version.</p>
+<h2>9. AI</h2>
+<p>Calorie and nutrition values, coach answers, plans and suggestions are written by AI. They are estimates and can be wrong. They make no decision with legal effect about you. You can send us a wrong or inappropriate answer with <strong>Report this answer</strong> under it.</p>
 
-<h2>10. Contact</h2>
-<p>For questions: <a href="mailto:dovranallanazarov25@gmail.com">dovranallanazarov25@gmail.com</a></p>
+<h2>10. Security</h2>
+<p>Data travels over encrypted connections (HTTPS), only our server can reach the database, and every request is checked against your sign-in. No method is perfectly secure; if there is a breach we will tell you and the authority as the law requires.</p>
 
-<p class="muted">FitAI · com.aistudio.fitai.vkyrsp</p>
+<h2>11. Age</h2>
+<p>FitAI is not directed at people under 18 and we do not knowingly collect their data. If you think someone under 18 has an account, write to us and we will delete it.</p>
+
+<h2>12. Changes</h2>
+<p>If we change this text, the new one appears on this page, and important changes are also announced in the app.</p>
+
+<p class="muted">FitAI · com.aistudio.fitai.vkyrsp · Dovran Allanazarov, İstanbul</p>
 
 </body>
 </html>
